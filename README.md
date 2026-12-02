@@ -33,17 +33,18 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.3** - expanded marine-warning coverage, selected-position
-seabed context, and bounded historical tsunami and wildfire reference layers.
+Current release: **v2.3.4** - UKMTO warning accuracy in the live map and the
+history view, and removal of unused collectors and endpoints.
 
 Release highlights:
 
-- MET Norway marine-warning polygons for Norwegian, Svalbard, and Barents waters.
-- NOAA GEBCO modeled depth context for selected maritime positions.
-- Optional NOAA historical-tsunami and French wildfire-history layers, kept
-  distinct from live warning and detection feeds.
+- UKMTO incident times taken from the warning text when the listed time is
+  impossible, and renumbered warnings shown once.
+- The history view shows the latest version of re-issued or corrected warnings.
+- Unused SATCOM and MSCIO code retired; the undocumented FAA special-use
+  airspace alias removed in favour of the restricted-airspace endpoint.
 
-Next tracked release: **v2.3.4**
+Next tracked release: **v2.3.5**
 
 Tracked next-release additions:
 

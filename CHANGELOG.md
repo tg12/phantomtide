@@ -6,7 +6,24 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.4 planning
+## [Unreleased] — v2.3.5 planning
+
+## v2.3.4 - 2026-12-02
+
+### UKMTO warning accuracy
+
+- When UKMTO's listed incident time falls after the warning itself, Phantom now uses the
+  incident date and time stated in the warning text.
+- A warning that UKMTO renumbers appears once instead of under both numbers.
+- The history view now shows the latest version of a re-issued or corrected warning, matching the
+  live map.
+
+### Cleanup
+
+- Retired the unused SATCOM visibility refresh and the leftover code of the retired EU NAVFOR
+  MSCIO layer.
+- Removed the undocumented `/api/static/faa-special-use-airspace` alias; use
+  `/api/static/faa-restricted-airspace`, which serves the same layer.
 
 ## v2.3.3 - 2026-11-22
 
