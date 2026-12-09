@@ -33,7 +33,7 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.4** - UKMTO warning accuracy in the live map and the
+Current release: **v2.3.5** - UKMTO warning accuracy in the live map and the
 history view, and removal of unused collectors and endpoints.
 
 Release highlights:
@@ -44,7 +44,7 @@ Release highlights:
 - Unused SATCOM and MSCIO code retired; the undocumented FAA special-use
   airspace alias removed in favour of the restricted-airspace endpoint.
 
-Next tracked release: **v2.3.5**
+Next tracked release: **v2.3.6**
 
 Tracked next-release additions:
 

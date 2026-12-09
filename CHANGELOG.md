@@ -6,7 +6,19 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.5 planning
+## [Unreleased] — v2.3.6 planning
+
+## v2.3.5 - 2026-12-09
+
+### UKMTO warning accuracy
+
+- Incident times now come from the incident date and time stated in the warning text whenever it
+  gives one. UKMTO's listed time often records when the report arrived rather than when the
+  incident happened.
+
+### Maintenance
+
+- Updated Python to 3.14.11 and refreshed the server's Python libraries to their current releases.
 
 ## v2.3.4 - 2026-12-02
 
