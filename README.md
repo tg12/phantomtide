@@ -33,16 +33,15 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.5** - UKMTO warning accuracy in the live map and the
-history view, and removal of unused collectors and endpoints.
+Current release: **v2.3.5** - UKMTO incident times now use the date and time
+stated in the warning text when available. Python and server libraries were
+also updated.
 
 Release highlights:
 
-- UKMTO incident times taken from the warning text when the listed time is
-  impossible, and renumbered warnings shown once.
-- The history view shows the latest version of re-issued or corrected warnings.
-- Unused SATCOM and MSCIO code retired; the undocumented FAA special-use
-  airspace alias removed in favour of the restricted-airspace endpoint.
+- UKMTO incident times use the date and time stated in the warning text when
+  available, rather than mistaking the report arrival time for the incident.
+- Updated Python to 3.14.11 and refreshed the server's Python libraries.
 
 Next tracked release: **v2.3.6**
 
