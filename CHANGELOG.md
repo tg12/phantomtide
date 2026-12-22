@@ -6,7 +6,30 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.6 planning
+## [Unreleased] — v2.3.7 planning
+
+## v2.3.6 - 2026-12-22
+
+### UKMTO warning accuracy
+
+- Warnings are now placed where their text puts them when UKMTO's listed coordinates contradict
+  it. Recent warnings described as off Al Faw, off Khor Fakkan and east of Ras Al Khafji had
+  been listed in the Saudi desert, off Pakistan and in Algeria. A position stated in the text is
+  used first, then a "distance and bearing from a named port" description. The original listed
+  position is kept with the warning.
+- Updates no longer replace a warning's original times. UKMTO issues each update with the
+  update's own times, and the map had been showing the latest update in place of the incident.
+  A warning now keeps its first issue time and incident time, shows the newest text, and lists
+  when it was last updated and what the first report said.
+
+### Security
+
+- Removed a JSON library with unfixed upstream vulnerabilities; the standard library now handles
+  JSON.
+
+### Maintenance
+
+- Updated the Node.js image used to build the frontend to 26.15.1.
 
 ## v2.3.5 - 2026-12-09
 

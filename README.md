@@ -33,17 +33,18 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.5** - UKMTO incident times now use the date and time
-stated in the warning text when available. Python and server libraries were
-also updated.
+Current release: **v2.3.6** - UKMTO warnings are placed where their text puts
+them, and updates no longer replace a warning's original times.
 
 Release highlights:
 
-- UKMTO incident times use the date and time stated in the warning text when
-  available, rather than mistaking the report arrival time for the incident.
-- Updated Python to 3.14.11 and refreshed the server's Python libraries.
+- UKMTO warnings whose listed coordinates contradict their text are placed where
+  the text puts them, with the listed position kept for reference.
+- Updated UKMTO warnings keep their first issue and incident times and show when
+  they were last updated.
+- Removed a JSON library with unfixed upstream vulnerabilities.
 
-Next tracked release: **v2.3.6**
+Next tracked release: **v2.3.7**
 
 Tracked next-release additions:
 
