@@ -6,7 +6,21 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.7 planning
+## [Unreleased] — v2.3.8 planning
+
+## v2.3.7 - 2026-12-23
+
+### Maritime context
+
+- Vessel details inside NOAA pilot boarding areas now explain that slow movement or loitering
+  can be consistent with pilot transfer. The note says area membership alone does not establish
+  activity or reduce risk.
+
+### Source intake
+
+- Reviewed supplemental sources against Phantom Tide's existing layers. Coastal exposure,
+  undersea cables, anchorages, and hazard reference data are already integrated or held under
+  existing source decisions, so this release adds no duplicate feeds.
 
 ## v2.3.6 - 2026-12-22
 

@@ -33,18 +33,16 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.6** - UKMTO warnings are placed where their text puts
-them, and updates no longer replace a warning's original times.
+Current release: **v2.3.7** - vessel details explain pilot-transfer context in
+NOAA pilot boarding areas without treating it as a reduction in risk.
 
 Release highlights:
 
-- UKMTO warnings whose listed coordinates contradict their text are placed where
-  the text puts them, with the listed position kept for reference.
-- Updated UKMTO warnings keep their first issue and incident times and show when
-  they were last updated.
-- Removed a JSON library with unfixed upstream vulnerabilities.
+- Vessel details now explain when slow movement or loitering can be consistent
+  with pilot transfer in a NOAA pilot boarding area; area membership alone does
+  not establish activity or reduce risk.
 
-Next tracked release: **v2.3.7**
+Next tracked release: **v2.3.8**
 
 Tracked next-release additions:
 
