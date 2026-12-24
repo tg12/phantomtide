@@ -6,7 +6,20 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.8 planning
+## [Unreleased] — v2.3.9 planning
+
+## v2.3.8 - 2026-12-24
+
+### Performance and reliability
+
+- Large static layers and shared reference state are now reused across requests and
+  restarts, reducing API startup work and delays on large map viewports.
+
+### Supplemental data
+
+- Area reports now include nearby Safecast measurements when available. Capture
+  times and measurement units remain visible; observations are labeled as raw
+  context, not a hazard assessment. Queries are bounded to 10 km and 25 results.
 
 ## v2.3.7 - 2026-12-23
 

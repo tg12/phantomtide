@@ -33,16 +33,28 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.7** - vessel details explain pilot-transfer context in
-NOAA pilot boarding areas without treating it as a reduction in risk.
+Current release: **v2.3.8** - Area Intelligence Reports now include nearby
+Safecast radiation measurements when available, with capture times and an
+explicit label that the observations are not a hazard assessment.
 
 Release highlights:
+
+- API startup and large map viewports now reuse precomputed static-layer data,
+  reducing repeated work and request delays.
+- Area reports query Safecast directly for up to 25 observations within 10 km.
+  Capture times and measurement units remain visible, and upstream failure does
+  not block the report. The requested area center is sent to Safecast for this
+  lookup.
+- Radiation measurements are supplemental context only; Phantom Tide does not
+  infer hazard levels from the volunteer observations.
+
+Previous release highlights:
 
 - Vessel details now explain when slow movement or loitering can be consistent
   with pilot transfer in a NOAA pilot boarding area; area membership alone does
   not establish activity or reduce risk.
 
-Next tracked release: **v2.3.8**
+Next tracked release: **v2.3.9**
 
 Tracked next-release additions:
 
