@@ -6,7 +6,20 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.9 planning
+## [Unreleased] — v2.3.10 planning
+
+## v2.3.9 — 2026-12-26
+
+### UI and interaction
+
+- Tablet-width desktop layouts keep the map stage full-width and expose the
+  Layers and Detail controls from 721px through 980px.
+- Opening Detail from the collapsed state works; the panel and backdrop stack
+  correctly, and Enter activates focused native controls.
+- Selecting a map signal closes its duplicate map popup. Bathymetry context
+  remains in its readable section instead of appearing again as raw JSON.
+
+No data sources were added or removed in this UI release.
 
 ## v2.3.8 - 2026-12-24
 

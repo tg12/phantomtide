@@ -33,11 +33,20 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.8** - Area Intelligence Reports now include nearby
-Safecast radiation measurements when available, with capture times and an
-explicit label that the observations are not a hazard assessment.
+Current release: **v2.3.9** - Tablet-width desktop controls stay reachable,
+the map keeps its full stage, and selected signals open in one readable detail
+surface. No data sources were added or removed.
 
 Release highlights:
+
+- Tablet-width desktop layouts keep Layers and Detail controls available from
+  721px through 980px.
+- Opening Detail from its collapsed state works, keyboard Enter activates
+  focused controls, and selecting a signal closes its duplicate map popup.
+- Bathymetry context stays in its readable section instead of appearing as raw
+  JSON in the attribute list.
+
+Previous release highlights:
 
 - API startup and large map viewports now reuse precomputed static-layer data,
   reducing repeated work and request delays.
@@ -54,7 +63,7 @@ Previous release highlights:
   with pilot transfer in a NOAA pilot boarding area; area membership alone does
   not establish activity or reduce risk.
 
-Next tracked release: **v2.3.9**
+Next tracked release: **v2.3.10**
 
 Tracked next-release additions:
 
