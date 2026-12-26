@@ -33,11 +33,16 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.9** - Tablet-width desktop controls stay reachable,
-the map keeps its full stage, and selected signals open in one readable detail
-surface. No data sources were added or removed.
+Current release: **v2.3.10** - Area reports now work end to end from the map:
+choose a radius, read the report in Detail, then copy or export it. No data
+sources were added or removed.
 
 Release highlights:
+
+- The area-report context menu keeps its radius choices open, and generated
+  reports open in the Detail panel with copy and export actions visible.
+
+Previous release highlights:
 
 - Tablet-width desktop layouts keep Layers and Detail controls available from
   721px through 980px.
@@ -57,13 +62,11 @@ Previous release highlights:
 - Radiation measurements are supplemental context only; Phantom Tide does not
   infer hazard levels from the volunteer observations.
 
-Previous release highlights:
-
 - Vessel details now explain when slow movement or loitering can be consistent
   with pilot transfer in a NOAA pilot boarding area; area membership alone does
   not establish activity or reduce risk.
 
-Next tracked release: **v2.3.10**
+Next tracked release: **v2.3.11**
 
 Tracked next-release additions:
 

@@ -6,7 +6,17 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.10 planning
+## [Unreleased] — v2.3.11 planning
+
+## v2.3.10 — 2026-12-26
+
+### UI and task completion
+
+- Area reports now complete from the map context menu: the radius choices stay
+  available, and the resulting report opens in Detail with copy and export
+  actions visible.
+
+No data sources were added or removed.
 
 ## v2.3.9 — 2026-12-26
 
