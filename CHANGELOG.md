@@ -6,7 +6,17 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.11 planning
+## [Unreleased] — v2.3.12 planning
+
+## v2.3.11 — 2026-12-26
+
+### UI and task completion
+
+- Layers and Detail stay visible in the narrow dashboard header. Other header
+  actions remain reachable through horizontal scrolling so users can open the
+  investigation launcher without widening the page.
+
+No data sources were added or removed.
 
 ## v2.3.10 — 2026-12-26
 

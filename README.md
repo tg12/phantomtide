@@ -33,16 +33,19 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.10** - Area reports now work end to end from the map:
-choose a radius, read the report in Detail, then copy or export it. No data
-sources were added or removed.
+Current release: **v2.3.11** - Layers and Detail stay visible at narrow dashboard
+widths, while the remaining header actions are reachable by horizontal scrolling.
+No data sources were added or removed.
 
 Release highlights:
 
-- The area-report context menu keeps its radius choices open, and generated
-  reports open in the Detail panel with copy and export actions visible.
+- The investigation launcher can be opened at 375 px and 393 px widths without
+  clipping its Layers control; other header actions remain reachable.
 
 Previous release highlights:
+
+- The area-report context menu keeps its radius choices open, and generated
+  reports open in the Detail panel with copy and export actions visible.
 
 - Tablet-width desktop layouts keep Layers and Detail controls available from
   721px through 980px.
@@ -66,7 +69,7 @@ Previous release highlights:
   with pilot transfer in a NOAA pilot boarding area; area membership alone does
   not establish activity or reduce risk.
 
-Next tracked release: **v2.3.11**
+Next tracked release: **v2.3.12**
 
 Tracked next-release additions:
 
