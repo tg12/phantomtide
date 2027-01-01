@@ -6,7 +6,22 @@ Dates are UTC. Versions follow semantic versioning.
 
 ---
 
-## [Unreleased] — v2.3.12 planning
+## [Unreleased] — v2.3.13 planning
+
+## v2.3.12 — 2027-01-01
+
+### UKMTO
+
+- UKMTO warning labels follow UKMTO's own numbering, which continues past 31
+  December. Warning 283-26, issued at 00:07 UTC on 1 January 2027, had been
+  labelled 283-27 and is now shown as 283-26.
+
+### Dependencies
+
+- Frontend security updates: js-yaml 4.3.3 (CVE-2026-162278) and
+  postcss-selector-parser 7.2.1 (GHSA-67xj-gfww-g738).
+
+No data sources were added or removed.
 
 ## v2.3.11 — 2026-12-26
 

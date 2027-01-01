@@ -33,11 +33,16 @@ What this public repository is:
 - Use the hosted product and the docs here to evaluate the workflow and
   release line.
 
-Current release: **v2.3.11** - Layers and Detail stay visible at narrow dashboard
-widths, while the remaining header actions are reachable by horizontal scrolling.
+Current release: **v2.3.12** - UKMTO warnings keep UKMTO's own numbering year
+across the new year, and two frontend dependencies received security updates.
 No data sources were added or removed.
 
 Release highlights:
+
+- UKMTO warning labels follow UKMTO's numbering, which continues past 31
+  December: warning 283-26, issued on 1 January 2027, is shown as 283-26.
+
+Previous release highlights:
 
 - The investigation launcher can be opened at 375 px and 393 px widths without
   clipping its Layers control; other header actions remain reachable.
@@ -69,7 +74,7 @@ Previous release highlights:
   with pilot transfer in a NOAA pilot boarding area; area membership alone does
   not establish activity or reduce risk.
 
-Next tracked release: **v2.3.12**
+Next tracked release: **v2.3.13**
 
 Tracked next-release additions:
 
